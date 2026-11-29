@@ -1,6 +1,6 @@
 # Audio credits
 
-Nature and temple files come from Wikimedia Commons. Mantra files are AI-generated voices, labelled as such in the app (D-027). Each was downloaded, trimmed (max 120 s), faded in and out, and converted to MP3 96 kbps mono. The original recordings were not edited in any other way.
+Nature and temple files come from Wikimedia Commons. AI-generated mantra voices were removed (D-048). Each was downloaded, trimmed (max 120 s), faded in and out, and converted to MP3 96 kbps mono. The original recordings were not edited in any other way.
 
 | File in app | Source title | Author | Licence | Source page | Note |
 |---|---|---|---|---|---|
@@ -16,17 +16,6 @@ Nature and temple files come from Wikimedia Commons. Mantra files are AI-generat
 | nature/crickets.mp3 | Field cricket unedited.ogg | Thatcher | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Field_cricket_unedited.ogg | Trimmed/converted (whole file, 10 s). ShareAlike applies to this file. |
 | temple/singing-bowl.mp3 | The sound of a singing bowl.wav | Valera N. Trubin | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_sound_of_a_singing_bowl.wav | Trimmed/converted (whole file, 28 s) |
 | mantras/gayatri-human.mp3 | Gayatri mantra.ogg | Wilfredor | CC0 | https://commons.wikimedia.org/wiki/File:Gayatri_mantra.ogg | Real human recording. Trimmed/converted (whole file, 21 s) |
-| mantras/om.mp3 | Om | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/gayatri.mp3 | Gayatri mantra | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/om-namah-shivaya.mp3 | Om Namah Shivaya | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/hare-krishna.mp3 | Hare Krishna mahamantra | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/vasudeva.mp3 | Om Namo Bhagavate Vasudevaya | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/ganesh.mp3 | Ganesh mantra | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/hanuman.mp3 | Hanuman mantra | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/durga.mp3 | Durga mantra | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/lakshmi.mp3 | Lakshmi mantra | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/saraswati.mp3 | Saraswati mantra | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
-| mantras/asato-ma.mp3 | Asato Ma Sadgamaya | PranaDin team (text-to-speech) | Made for this app | - | AI-generated voice. Reused from the earlier prototype with a visible label (D-027). Converted to MP3 |
 
 ## Licence notes
 
